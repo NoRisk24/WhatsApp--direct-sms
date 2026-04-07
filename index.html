@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WhatsApp Direct - Premium RGB</title>
     <style>
-        /* ব্যাকগ্রাউন্ডে অ্যানিমেটেড RGB গ্রেডিয়েন্ট */
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             display: flex;
@@ -14,20 +13,15 @@
             height: 100vh;
             margin: 0;
             overflow: hidden;
-            /* RGB কালার কম্বিনেশন */
             background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
             background-size: 400% 400%;
             animation: gradientBG 15s ease infinite;
         }
-
-        /* ব্যাকগ্রাউন্ড মুভমেন্ট অ্যানিমেশন */
         @keyframes gradientBG {
             0% { background-position: 0% 50%; }
             50% { background-position: 100% 50%; }
             100% { background-position: 0% 50%; }
         }
-
-        /* মেইন কন্টেইনার */
         .container {
             background: rgba(255, 255, 255, 0.95); /* হালকা স্বচ্ছ সাদা */
             padding: 95px 30px 45px 30px;
@@ -38,8 +32,6 @@
             box-shadow: 0 15px 35px rgba(0,0,0,0.2);
             backdrop-filter: blur(10px); /* গ্লাস ইফেক্ট */
         }
-
-        /* লোগো এবং অ্যানিমেটেড RGB গ্লো */
         .logo-wrapper {
             position: absolute;
             top: -80px;
@@ -79,7 +71,6 @@
             letter-spacing: -0.5px;
         }
         
-        /* ফরম্যাট লিস্ট বক্স */
         .format-list {
             color: #444;
             font-size: 14px;
@@ -95,7 +86,6 @@
             color: #128C7E;
         }
 
-        /* ইনপুট ফিল্ড */
         input {
             width: 100%;
             padding: 18px;
@@ -127,7 +117,6 @@
             justify-content: center;
         }
 
-        /* ব্লিংকিং ডট */
         .dot {
             height: 10px;
             width: 10px;
@@ -175,8 +164,6 @@
         let rawValue = this.value;
         let cleaned = rawValue.replace(/\D/g, ''); 
         let finalPhone = "";
-
-        // স্মার্ট লজিক (১০, ১১ বা ১৩ ডিজিট চেক)
         if (cleaned.length === 11 && cleaned.startsWith('0')) {
             finalPhone = '88' + cleaned;
         } 
